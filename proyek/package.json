@@ -1,0 +1,24 @@
+{
+  "name": "motion-iklan-produk",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9",
+    "@remotion/cli": "4.0.551",
+    "@remotion/three": "4.0.551",
+    "react": "^19",
+    "react-dom": "^19",
+    "remotion": "4.0.551",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "@types/three": "*",
+    "typescript": "^5"
+  }
+}

@@ -1,0 +1,6 @@
+numpy
+scipy
+opencv-python
+av>=14
+pillow
+fonttools

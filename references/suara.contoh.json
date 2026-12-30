@@ -1,0 +1,19 @@
+{
+  "bpm": 105,
+  "ketuk": 33,
+  "lagu": {"file": "lagu.mp3", "mulai": 85.74, "keras": 0.6, "naik_turun": [[0, 1], [7.4, 1], [7.7, 0.42], [10.75, 0.42], [10.97, 1], [32.2, 1], [32.6, 0]]},
+  "efek": [
+    {"file": "sfx/jatuh.wav", "ketuk": 0, "geser": 0.03, "db": -5, "puncak": true},
+    {"file": "sfx/jatuh.wav", "ketuk": 1, "geser": 0.03, "db": -5, "nada": -1, "puncak": true},
+    {"file": "sfx/jatuh.wav", "ketuk": 2, "geser": 0.03, "db": -5, "nada": -2, "puncak": true},
+    {"file": "sfx/hantam.wav", "ketuk": 4, "db": -4, "puncak": true},
+    {"file": "sfx/besi.wav", "ketuk": 8, "db": -1, "puncak": true},
+    {"file": "sfx/desis.wav", "ketuk": 8, "db": -3.5, "potong": [0.9, 2.65], "pudar": 0.12},
+    {"file": "sfx/api.wav", "ketuk": 8, "db": -7, "pan": -0.2},
+    {"file": "sfx/hantam.wav", "ketuk": 11, "db": -2, "puncak": true},
+    {"file": "sfx/tik.wav", "ketuk": 12.25, "geser": 0.03, "db": -6, "pan": -0.35},
+    {"file": "sfx/hantam.wav", "ketuk": 19, "db": -3, "puncak": true},
+    {"file": "sfx/ledak.wav", "ketuk": 23, "db": -2},
+    {"file": "sfx/hantam.wav", "ketuk": 26, "geser": 0.24, "db": -3, "puncak": true}
+  ]
+}
